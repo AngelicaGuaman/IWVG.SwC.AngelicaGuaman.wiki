@@ -2,7 +2,22 @@ La clase Point nos permite crear puntos de dos coordenadas x e y, las cuales son
 El desarrollo también se encargará de realizar tests para comprobar el correcto funcionamiento de la nueva funcionalidad.
 
 ## Modificar coordenadas
-1. Coordenada X
+1. Añadir el método `setX` para la coordenada X:
+    * **Parámetros de entrada**:
+    * **Desarrollo**:
+    * **Retorno**: 
 
-1. Coordenada Y
+1. Añadir el método `setY` para la coordenada Y:
+    * **Parámetros de entrada**:
+    * **Desarrollo**:
+    * **Retorno**: 
 
+1. Añadir el test `testCheckNewX` para la coordenada X:
+    * **Parámetros de entrada**:
+    * **Desarrollo**:
+    * **Retorno**: 
+
+1. Añadir el test `testCheckNewY` para la coordenada Y:
+    * **Parámetros de entrada**:
+    * **Desarrollo**:
+    * **Retorno**: 
