@@ -6,7 +6,7 @@ A continuación, se describen las tareas a realizar:
 ## Nombre en mayúscula
 
 1. Añadir un método que nos permita convertir el nombre del usuario a mayúscula.
-* **Nombre del método**: `nameToUpperCase`.
+    * **Nombre del método**: `nameToUpperCase`.
 * **Parámetros de entrada**: Ninguno.
 * **Desarrollo**: Utilizará el atributo `name` y lo transformará a mayúscula.
 * **Retorno**: void.
