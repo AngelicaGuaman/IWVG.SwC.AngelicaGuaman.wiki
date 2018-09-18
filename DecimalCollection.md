@@ -6,7 +6,7 @@ Se pretende añadir el método `media` para obtener la media de los valores de u
 * **Desarrollo**: Se utilizará el método `sum` para calcular la media.
 * **Retorno**: double.
 
-## Añadir el test `testMedia`
+## Añadir el test `testMedia` en `DecimalCollectionTest`
 * **Prerrequisitos**: Verificar que tenemos una colección instanciada correctamente.
 * **Desarrollo**: Utilizar el método `media`.
 * **Retorno**: Verificar que la media obtenida, según los valores de la colección, es correcta.
