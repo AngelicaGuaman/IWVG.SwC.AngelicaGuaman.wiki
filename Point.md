@@ -12,12 +12,12 @@ El desarrollo también se encargará de realizar tests para comprobar el correct
     * **Desarrollo**: modificar la coordenada `y`.
     * **Retorno**: void.
 
-1. Añadir el test `testCheckNewX` para la coordenada X:
+1. Añadir el test `testCheckNewX` para la coordenada X en `PointTest`:
     * **Prerrequisitos**: Verificar que existe el objeto `Point` instanciado correctamente.
     * **Desarrollo**: Utilizar el método `setX` para modificar la coordenada.
     * **Comprobación**: Verificar que la coordenada ha sido modificada correctamente.
 
-1. Añadir el test `testCheckNewY` para la coordenada Y:
+1. Añadir el test `testCheckNewY` para la coordenada Y en `PointTest`:
     * **Prerrequisitos**: Verificar que existe el objeto `Point` instanciado correctamente.
     * **Desarrollo**: Utilizar el método `setY` para modificar la coordenada.
     * **Comprobación**: Verificar que la coordenada ha sido modificada correctamente.
