@@ -18,6 +18,6 @@ El desarrollo también se encargará de realizar tests para comprobar el correct
     * **Comprobación**: Verificar que la coordenada ha sido modificada correctamente.
 
 1. Añadir el test `testCheckNewY` para la coordenada Y:
-    * **Prerrequisitos**: Verificar que existe el objeto Point instanciado correctamente.
-    * **Desarrollo**: Utilizar el método setY para modificar la coordenada.
+    * **Prerrequisitos**: Verificar que existe el objeto `Point` instanciado correctamente.
+    * **Desarrollo**: Utilizar el método `setY` para modificar la coordenada.
     * **Comprobación**: Verificar que la coordenada ha sido modificada correctamente.
