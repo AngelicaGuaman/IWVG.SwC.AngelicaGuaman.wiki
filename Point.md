@@ -3,14 +3,14 @@ El desarrollo también se encargará de realizar tests para comprobar el correct
 
 ## Modificar coordenadas
 1. Añadir el método `setX` para la coordenada X:
-    * **Parámetros de entrada**:
-    * **Desarrollo**:
-    * **Retorno**: 
+    * **Parámetros de entrada**: `x` que será de tipo entero.
+    * **Desarrollo**: modificar la coordenada `x`.
+    * **Retorno**: void.
 
 1. Añadir el método `setY` para la coordenada Y:
-    * **Parámetros de entrada**:
-    * **Desarrollo**:
-    * **Retorno**: 
+    * **Parámetros de entrada**: `y` que será de tipo entero.
+    * **Desarrollo**: modificar la coordenada `y`.
+    * **Retorno**: void.
 
 1. Añadir el test `testCheckNewX` para la coordenada X:
     * **Parámetros de entrada**:
