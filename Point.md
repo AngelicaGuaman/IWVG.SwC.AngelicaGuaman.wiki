@@ -1,4 +1,4 @@
-La clase Point nos permite crear puntos de dos coordenadas x e y, las cuales son de tipo entero.
+La clase `Point` nos permite crear puntos de dos coordenadas x e y, las cuales son de tipo entero.
 El desarrollo también se encargará de realizar tests para comprobar el correcto funcionamiento de la nueva funcionalidad.
 
 ## Modificar coordenadas
@@ -13,11 +13,11 @@ El desarrollo también se encargará de realizar tests para comprobar el correct
     * **Retorno**: void.
 
 1. Añadir el test `testCheckNewX` para la coordenada X:
-    * **Parámetros de entrada**:
-    * **Desarrollo**:
-    * **Retorno**: 
+    * **Prerrequisitos**: Verificar que existe el objeto `Point` instanciado correctamente.
+    * **Desarrollo**: Utilizar el método `setX` para modificar la coordenada.
+    * **Comprobación**: Verificar que la coordenada ha sido modificada correctamente.
 
 1. Añadir el test `testCheckNewY` para la coordenada Y:
-    * **Parámetros de entrada**:
-    * **Desarrollo**:
-    * **Retorno**: 
+    * **Prerrequisitos**: Verificar que existe el objeto Point instanciado correctamente.
+    * **Desarrollo**: Utilizar el método setY para modificar la coordenada.
+    * **Comprobación**: Verificar que la coordenada ha sido modificada correctamente.
