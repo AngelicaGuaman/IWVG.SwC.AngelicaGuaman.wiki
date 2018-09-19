@@ -27,9 +27,14 @@ En esta clase se añadirán los métodos `isPropia`, `isImpropia`, `isEquivalent
 1. Añadir el método `isEquivalente`
     * **Parámetros de entrada**: recibe un objeto de tipo `Fraction`.
     * **Desarrollo**: **Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios**.
-    * **Retorno**: boolean.
+    * **Retorno**: boolean si las dos fracciones son equivalentes.
 
-1. Añadir test `testIsImpropia` en `FractionTest`
-    * **Prerrequisitos**: Verificar que existe un objeto de tipo `Fraction` instanciado correctamente.
-    * **Desarrollo**: utilizar el método `isImpropia`.
-    * **Retorno**: Comprobar que la fracción es impropia.
+1. Añadir test `testIsEquivalente` en `FractionTest`
+    * **Prerrequisitos**: Verificar que existe dos objetos de tipo `Fraction` instanciados correctamente que cumplan la condición que sean equivalentes.
+    * **Desarrollo**: utilizar el método `isEquivalente` con los dos objetos creados anteriormente.
+    * **Retorno**: Comprobar que las fracciones no son equivalentes.
+
+1. Añadir test `testIsNotEquivalente` en `FractionTest`
+    * **Prerrequisitos**: Verificar que existe dos objetos de tipo `Fraction` instanciados correctamente que no cumplan la condición que sean equivalentes.
+    * **Desarrollo**: utilizar el método `isEquivalente` con los dos objetos creados anteriormente.
+    * **Retorno**: Comprobar que las fracciones no son equivalentes.
