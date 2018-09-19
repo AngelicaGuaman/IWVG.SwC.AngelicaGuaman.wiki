@@ -1,5 +1,6 @@
 Welcome to the IWVG.SwC.AngelicaGuaman wiki!
 
+A continuación, se describirán las tareas que debe realizar los desarrolladores según la tarea asignada. 
 
 1. [Point](https://github.com/AngelicaGuaman/IWVG.SwC.AngelicaGuaman/wiki/Point)
 1. [User](https://github.com/AngelicaGuaman/IWVG.SwC.AngelicaGuaman/wiki/User)
